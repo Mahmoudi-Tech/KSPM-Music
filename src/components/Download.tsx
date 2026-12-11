@@ -3,7 +3,7 @@ import Reveal from "./Reveal";
 import { NoteGlyph } from "./Logo";
 
 const APK_URL =
-  "https://github.com/Mahmoudi-Tech/KSPM-Music/releases/download/v1.1/KSPM.Music_V1.1.apk";
+  "https://github.com/Mahmoudi-Tech/KSPM-Music/releases/download/v2.0.0/KSPM-Music_V2.0.0.apk";
 
 function GooglePlayIcon({ className = "h-8 w-8" }: { className?: string }) {
   return (
